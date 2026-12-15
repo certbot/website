@@ -1,5 +1,15 @@
 [
 {
+  "name": "HostTurka",
+  "link": "https://hostingturka.com/",
+  "category": "full",
+  "tutorial": "",
+  "announcement": "",
+  "plan": "https://hostingturka.com/en/web-hosting",
+  "reviewed": "2026.12.15",
+  "note": "On cPanel shared hosting, AutoSSL issues and renews Let’s Encrypt certificates automatically for domains that point to the hosting account and pass domain validation."
+},
+{
   "name": "Bigdomainhost",
   "link": "https://bigdomainhost.in/",
   "category": "full",
