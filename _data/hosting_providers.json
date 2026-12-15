@@ -2978,5 +2978,15 @@
     "plan": "https://pethost.dev/#faq",
     "reviewed": "2026.10.25",
     "note": ""
+  },
+  {
+    "name": "turbopress",
+    "link": "https://turbopress.de/",
+    "category": "partial",
+    "tutorial": "https://turbopress.de/kostenloses-ssl-zertifikat/",
+    "announcement": "",
+    "plan": "",
+    "reviewed": "2026.12.15",
+    "note": "HTTPS is automatic for domains using turbopress nameservers. The website is in German."
   }
 ]
