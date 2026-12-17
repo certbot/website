@@ -1,5 +1,15 @@
 [
 {
+  "name": "Gregale",
+  "link": "https://gregale.dev/",
+  "category": "partial",
+  "tutorial": "https://gregale.dev/docs/custom-domains",
+  "announcement": "",
+  "plan": "",
+  "reviewed": "2026.12.17",
+  "note": "Custom domains require DNS verification and routing. Certificates are issued on the first HTTPS connection and renewed automatically."
+},
+{
   "name": "Bigdomainhost",
   "link": "https://bigdomainhost.in/",
   "category": "full",
