@@ -2978,5 +2978,15 @@
     "plan": "https://pethost.dev/#faq",
     "reviewed": "2026.10.25",
     "note": ""
+  },
+  {
+    "name": "ArabyHost",
+    "link": "https://arabyhost.com/en/",
+    "category": "full",
+    "tutorial": "",
+    "announcement": "",
+    "plan": "https://arabyhost.com/en/web-hosting/",
+    "reviewed": "2026.12.22",
+    "note": "Website, control panel and support in Arabic and English."
   }
 ]
