@@ -1,5 +1,15 @@
 [
 {
+  "name": "Fasting Host",
+  "link": "https://fasting.host/",
+  "category": "full",
+  "tutorial": "",
+  "announcement": "https://fasting.host/ssl",
+  "plan": "",
+  "reviewed": "2026.12.23",
+  "note": ""
+},
+{
   "name": "Bigdomainhost",
   "link": "https://bigdomainhost.in/",
   "category": "full",
