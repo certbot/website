@@ -1,5 +1,15 @@
 [
 {
+  "name": "turbopress",
+  "link": "https://turbopress.de/",
+  "category": "partial",
+  "tutorial": "https://turbopress.de/kostenloses-ssl-zertifikat/",
+  "announcement": "",
+  "plan": "",
+  "reviewed": "2026.12.25",
+  "note": "Full support for domains using the turbopress nameservers. The website is in German."
+},
+{
   "name": "Bigdomainhost",
   "link": "https://bigdomainhost.in/",
   "category": "full",
