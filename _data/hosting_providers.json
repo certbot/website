@@ -2978,5 +2978,15 @@
     "plan": "https://pethost.dev/#faq",
     "reviewed": "2026.10.25",
     "note": ""
+  },
+  {
+    "name": "DomeinOpMaat",
+    "link": "https://domeinopmaat.nl/",
+    "category": "partial",
+    "tutorial": "https://domeinopmaat.nl/hulp/ssl-slotje/",
+    "announcement": "",
+    "plan": "",
+    "reviewed": "2026.12.29",
+    "note": "The website is in Dutch."
   }
 ]
