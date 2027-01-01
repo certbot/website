@@ -1,5 +1,15 @@
 [
 {
+  "name": "Automatio",
+  "link": "https://automatio.ai/",
+  "category": "full",
+  "tutorial": "",
+  "announcement": "",
+  "plan": "https://automatio.ai/build",
+  "reviewed": "2027.1.1",
+  "note": ""
+},
+{
   "name": "Bigdomainhost",
   "link": "https://bigdomainhost.in/",
   "category": "full",
